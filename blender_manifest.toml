@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+
+id = "geodesic_domes"
+version = "0.4.0"
+name = "Geodesic Domes"
+tagline = "Create geodesic dome type objects"
+maintainer = "Sancte3D <sancte3d@users.noreply.github.com>"
+type = "add-on"
+
+website = "https://github.com/Sancte3D/dome"
+
+tags = ["Add Mesh"]
+
+blender_version_min = "4.2.0"
+
+license = [
+    "SPDX:GPL-2.0-or-later",
+]
+
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    "/.git/",
+    "/*.md",
+]
